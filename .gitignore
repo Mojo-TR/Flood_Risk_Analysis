@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.DS_Store
+*.shp
+*.dbf
+*.shx
+*.prj
+*.cpg
+data/
+
