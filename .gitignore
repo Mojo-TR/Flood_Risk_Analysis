@@ -220,3 +220,8 @@ __marimo__/
 .streamlit/secrets.toml
 
 .venv/
+echo "data/Parcels.*
+data/real_acct_2025.txt
+data/S_FLD_HAZ_AR.*
+data/S_FLD_HAZ_AR.shp
+" >> .gitignore
