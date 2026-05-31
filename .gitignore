@@ -221,6 +221,7 @@ __marimo__/
 
 .venv/
 data/Parcels.*
+data/Parcels.shp.xml
 data/real_acct_2025.txt
 data/S_FLD_HAZ_AR.*
 data/S_FLD_HAZ_AR.shp
